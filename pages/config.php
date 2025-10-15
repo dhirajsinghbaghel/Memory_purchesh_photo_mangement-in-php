@@ -1,7 +1,7 @@
 <?php
 
-$keyId = 'rzp_test_b02GHgDaoINsO6';
-$keySecret = 'DRCpyffcL6efbgvGCrHzz0jB';
+$keyId = '';
+$keySecret = '';
 $displayCurrency = 'INR';
 
 //These should be commented out in production
