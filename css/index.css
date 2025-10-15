@@ -1,0 +1,83 @@
+*{
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+.color_one{
+  color: #B1F0F7;
+}
+.bg_one{
+  background-color: #B1F0F7;
+}
+.color_two{
+  color: #81BFDA;
+}
+.bg_two{
+  background-color: #81BFDA;
+}
+.color_three{
+  color: #F5F0CD;
+}
+.bg_three{
+  background-color: #F5F0CD;
+}
+.color_four{
+  color: #FADA7A;
+}
+.bg_four{
+  background-color: #FADA7A;
+}
+.heigh_100vh{
+  height: 100vh;
+}
+body{
+  background-color:#F5F0CD !important;
+}
+#main_box{
+  position: relative;
+}
+#loginBox{
+  width: 80%;
+  min-height:50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  background: #F5F0CD;
+  padding: 20px;
+  border-radius: 18px;
+  text-align: left;
+
+}
+#pass_eye,#loginpass_eye{
+  position: absolute;
+  right:5px;
+  top:35px;
+  color:black;
+  opacity: 0.5;
+}
+
+
+#ragisterBox{
+  width: 80%;
+  min-height:50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  background: #F5F0CD;
+  padding: 20px;
+  border-radius: 18px;
+  text-align: left;
+}
+
+#pass_box{
+  position: relative;
+}
+
+#pass_loader{
+  position: absolute;
+  right:5px;
+  top:35px;
+  color:black;
+}

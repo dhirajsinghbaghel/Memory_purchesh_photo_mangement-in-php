@@ -1,0 +1,81 @@
+*{
+  padding:0px;
+  margin:0px;
+  box-sizing: border-box;
+  /* background:blue;  */
+}
+
+
+.color_one{
+  color: #B1F0F7 !important;
+}
+.bg_one{
+  background-color: #B1F0F7;
+}
+.color_two{
+  color: #81BFDA !important;
+}
+.bg_two{
+  background-color: #81BFDA;
+}
+.color_three{
+  color: #F5F0CD!important;
+}
+.bg_three{
+  background-color: #F5F0CD;
+}
+.color_four{
+  color: #FADA7A!important;
+}
+.bg_four{
+  background-color: #FADA7A;
+}
+.heigh_100vh{
+  height: 100vh;
+}
+body{
+  background-color:#EFE9D5!important;
+}
+
+#UserName{
+  text-transform: capitalize;
+}
+
+span:focus{
+  border:2px dashed white;
+  box-shadow: 0px 4px 4px grey;
+  padding:2px;
+}
+#card{
+    background-color: #81BFDA;
+  color:white;
+  border: none;
+  margin-top:10px;
+}
+#footer{
+  border: white 1px groove;
+}
+#card .delete_icon{
+  color: black;
+  cursor: pointer;
+}
+#card .download_icon{
+  color: red;
+  cursor: pointer;
+}
+#card .edit_icon,.save_icon{
+  color: blue;
+  cursor: pointer;
+}
+#card  #footer{
+  background: white;
+
+
+}
+#card img{
+  cursor:zoom-in;
+}
+
+#footer span{
+  color: gray;
+}
